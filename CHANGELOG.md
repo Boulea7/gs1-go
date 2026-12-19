@@ -9,6 +9,9 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ### Added
 
+- `ValidateGMN` and `KeyGMN` for Global Model Numbers. Check-digit validation
+  and encoding now verify both check characters of AIs 8013 and 8014 (#61).
+
 - `symbol.WithAddOn` attaches a two- or five-digit supplement to EAN-13,
   EAN-8, UPC-A and UPC-E barcodes. The printed supplement retains leading
   zeros and appears above its bars.
